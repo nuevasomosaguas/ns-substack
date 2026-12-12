@@ -1,0 +1,19 @@
+# Sistema y editores
+.DS_Store
+*~
+
+# R y Quarto
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+/.quarto/
+**/*.quarto_ipynb
+/_site/
+
+# Python
+__pycache__/
+.venv/
+
+# Secretos
+.env
