@@ -17,3 +17,7 @@ __pycache__/
 
 # Secretos
 .env
+
+# Obsidian y borradores locales
+/.obsidian/
+/borradores/
