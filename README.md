@@ -20,3 +20,5 @@ articulos/
 ```
 
 Los borradores de trabajo y la configuración local de Obsidian (`borradores/` y `.obsidian/`) quedan fuera de Git.
+
+La plantilla de Obsidian está en [`_plantilla/articulo.md`](_plantilla/articulo.md). Para pasar una entrega a Substack, copia `title` y `subtitle` en la cabecera del editor y pega el cuerpo desde la vista de lectura de Obsidian o convertido a HTML con `pandoc -f markdown -t html`.
